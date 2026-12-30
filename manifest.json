@@ -1,0 +1,26 @@
+{
+  "name": "لوحة المدير — متابعة الأرصدة والاستعلامات",
+  "short_name": "مدير نينوى",
+  "description": "أداة رقمية مساندة غير رسمية لإدارة الموافقات والاستعلامات والبلاغات والرسائل — دائرة صحة نينوى / قسم الصيدلة",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
